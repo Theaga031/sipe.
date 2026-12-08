@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stofs | Lavagem e blindagem de estofados em Belo Horizonte</title>
+<meta name="description" content="Lavagem e blindagem de estofados em Belo Horizonte com a Stofs. Limpe e proteja seu sofá e outros estofados. Peça seu orçamento pelo WhatsApp.">
+<meta name="theme-color" content="#2563eb">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Stofs | Lavagem e blindagem de estofados em Belo Horizonte">
+<meta property="og:description" content="Lavagem e blindagem de estofados em Belo Horizonte com a Stofs. Limpe e proteja seu sofá e outros estofados. Peça seu orçamento pelo WhatsApp.">
+<style>
+:root{--primary:#2563eb;--on-primary:#fff;--ink:#0f172a;--muted:#475569;--bg:#fff;--card:#f8fafc;--line:#e2e8f0;--band:#1e3a8a;--on-band:#fff}
+.hero{background:linear-gradient(180deg,#dbeafe 0,#fff 100%)}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;color:var(--ink);background:var(--bg);-webkit-text-size-adjust:100%}
+.wrap{width:min(1080px,100% - 2rem);margin-inline:auto}
+a{color:inherit}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.75rem}
+.brand{font-weight:800;font-size:1.1rem;letter-spacing:-.01em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:.8rem 1.5rem;border-radius:999px;background:var(--primary);color:var(--on-primary);font-weight:700;text-decoration:none;transition:transform .15s,filter .15s}
+.btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn-sm{min-height:40px;padding:.5rem 1.1rem;font-size:.9rem}
+.hero{padding:clamp(3rem,9vw,6rem) 0 clamp(2.5rem,7vw,4.5rem)}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--primary);margin-bottom:1rem}
+h1{font-size:clamp(2rem,6vw,3.6rem);line-height:1.08;letter-spacing:-.02em;max-width:18ch}
+.lead{font-size:clamp(1.05rem,2.4vw,1.3rem);color:var(--muted);max-width:56ch;margin-top:1.25rem}
+.actions{margin-top:2rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+.rating{font-size:.95rem;color:var(--muted)}
+.rating b{color:var(--ink)}
+section{padding-block:clamp(2.5rem,6vw,4.5rem)}
+h2{font-size:clamp(1.5rem,4vw,2.2rem);letter-spacing:-.015em;margin-bottom:1.5rem}
+.benefits ul{list-style:none;display:grid;gap:.75rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.benefits li{padding:1rem 1.1rem;border-radius:14px;background:var(--card);border:1px solid var(--line);font-weight:600}
+.benefits li::before{content:"✓";color:var(--primary);font-weight:800;margin-right:.5rem}
+.cards{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{padding:1.4rem;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.card h3{font-size:1.1rem;margin-bottom:.4rem}
+.card p{color:var(--muted);font-size:.97rem}
+.about p{max-width:70ch;color:var(--muted);font-size:1.05rem}
+.faq details{border-bottom:1px solid var(--line);padding-block:1rem}
+.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::after{content:"+";color:var(--primary);font-size:1.3rem;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin-top:.6rem;color:var(--muted)}
+.final{text-align:center;background:var(--band);color:var(--on-band)}
+.final h2{margin-inline:auto;max-width:22ch}
+.final .btn{background:var(--on-band);color:var(--band)}
+footer{padding:2rem 0 5.5rem;font-size:.92rem;color:var(--muted);border-top:1px solid var(--line)}
+footer .wrap{display:grid;gap:.25rem}
+.logo{height:40px;width:auto;max-width:160px;object-fit:contain;display:block}
+.brandbox{display:flex;align-items:center;gap:.6rem}
+.gallery .grid{display:grid;gap:.75rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;border:1px solid var(--line);display:block}
+.float{position:fixed;right:1rem;bottom:1rem;z-index:6;display:inline-flex;align-items:center;min-height:52px;padding:.7rem 1.3rem;border-radius:999px;background:#25d366;color:#fff;font-weight:800;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Stofs","description":"Lavagem e blindagem de estofados em Belo Horizonte com a Stofs. Limpe e proteja seu sofá e outros estofados. Peça seu orçamento pelo WhatsApp.","telephone":"+5531972261519","areaServed":"Belo Horizonte","address":"R. José Júlio Ferreira, 58 - 202 - Fernão Dias, Belo Horizonte - MG, 31910-460"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><span class="brandbox"><img class="logo" src="data:image/webp;base64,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" alt="Logo de Stofs"><span class="brand">Stofs</span></span><a class="btn btn-sm" href="https://wa.me/5531972261519?text=Ol%C3%A1!%20Vi%20o%20site%20de%20Stofs%20e%20quero%20saber%20mais.">Peça seu orçamento no WhatsApp</a></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<p class="eyebrow">Lavagem de estofados em Belo Horizonte</p>
+<h1>Lavagem e blindagem de estofados em Belo Horizonte</h1>
+<p class="lead">A Stofs limpa o seu estofado e aplica a blindagem para ajudar a protegê-lo no dia a dia. Fale com a gente no WhatsApp e peça seu orçamento.</p>
+<div class="actions"><a class="btn" href="https://wa.me/5531972261519?text=Ol%C3%A1!%20Vi%20o%20site%20de%20Stofs%20e%20quero%20saber%20mais.">Peça seu orçamento no WhatsApp</a></div>
+</div></section>
+<section class="benefits"><div class="wrap"><ul><li>Lavagem e blindagem no mesmo serviço</li><li>Atendimento para estofados em Belo Horizonte</li><li>Contato direto e rápido pelo WhatsApp</li><li>Orçamento combinado de forma simples</li></ul></div></section>
+<section id="servicos"><div class="wrap"><h2>O que fazemos</h2><div class="cards"><article class="card"><h3>Lavagem de estofados</h3><p>Limpeza do estofado para remover sujeira acumulada, poeira e manchas do uso diário, deixando o móvel mais limpo e agradável.</p></article><article class="card"><h3>Blindagem de estofados</h3><p>Proteção aplicada ao tecido depois da limpeza, para ajudar o estofado a resistir melhor a líquidos e à sujeira do dia a dia.</p></article><article class="card"><h3>Lavagem com blindagem</h3><p>Os dois serviços combinados: primeiro a limpeza, depois a proteção. Fale com a Stofs para saber como contratar.</p></article></div></div></section>
+<section class="about"><div class="wrap"><h2>Sobre Stofs</h2><p>A Stofs é um negócio de Belo Horizonte, na região do Fernão Dias, dedicado à lavagem e à blindagem de estofados. Sofá, poltrona e cadeira acumulam poeira, manchas e odores com o uso diário. Nosso trabalho é limpar o estofado e, em seguida, protegê-lo com a blindagem, para que ele continue agradável de usar. Para saber como funciona e combinar o atendimento, é só chamar no WhatsApp.</p></div></section>
+<section class="faq"><div class="wrap"><h2>Perguntas frequentes</h2><details><summary>Por que lavar o estofado antes da blindagem?</summary><p>A proteção funciona melhor sobre um tecido limpo. Por isso a lavagem vem primeiro e a blindagem depois.</p></details><details><summary>A blindagem dispensa a limpeza do estofado?</summary><p>Não. Ela ajuda a proteger o tecido, mas o estofado continua precisando de cuidados e de limpeza com o tempo.</p></details><details><summary>Como peço um orçamento?</summary><p>Chame a Stofs no WhatsApp, conte qual estofado você quer lavar e combinamos os próximos passos por lá.</p></details><details><summary>A Stofs atende em Belo Horizonte?</summary><p>Sim. A Stofs fica no bairro Fernão Dias, em Belo Horizonte. Chame no WhatsApp para confirmar o atendimento no seu endereço.</p></details></div></section>
+<section class="final"><div class="wrap"><h2>Lavagem e blindagem de estofados em Belo Horizonte</h2><a class="btn" href="https://wa.me/5531972261519?text=Ol%C3%A1!%20Vi%20o%20site%20de%20Stofs%20e%20quero%20saber%20mais.">Peça seu orçamento no WhatsApp</a></div></section>
+</main>
+<footer><div class="wrap"><strong>Stofs</strong><span>R. José Júlio Ferreira, 58 - 202 - Fernão Dias, Belo Horizonte - MG, 31910-460</span></div></footer>
+<a class="float" href="https://wa.me/5531972261519?text=Ol%C3%A1!%20Vi%20o%20site%20de%20Stofs%20e%20quero%20saber%20mais." aria-label="Chamar no WhatsApp">WhatsApp</a>
+</body>
+</html>
